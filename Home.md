@@ -1,0 +1,7 @@
+![](https://github.com/aggg6/Lab-Assignment-6/blob/master/Documentation/im1.PNG)
+![](https://github.com/aggg6/Lab-Assignment-6/blob/master/Documentation/im2.PNG)
+![](https://github.com/aggg6/Lab-Assignment-6/blob/master/Documentation/im3.PNG)
+![](https://github.com/aggg6/Lab-Assignment-6/blob/master/Documentation/sc1.PNG)
+![](https://github.com/aggg6/Lab-Assignment-6/blob/master/Documentation/sc2.PNG)
+![](https://github.com/aggg6/Lab-Assignment-6/blob/master/Documentation/sc3.PNG)
+![](https://github.com/aggg6/Lab-Assignment-6/blob/master/Documentation/sc4.png)
